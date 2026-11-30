@@ -5,7 +5,7 @@ import type { CaseStudy } from '../data/universeContent';
 import { copyTextToClipboard } from '../utils/clipboard';
 import { MigrationIllustration } from './MigrationIllustration';
 import { CaseTimeline } from './CaseTimeline';
-import { CASE_DOMAINS, CASE_METADATA, CASE_TYPES, EMPTY_CASE_FILTERS, findCases } from '../data/caseExplorer';
+import { CASE_DOMAINS, CASE_METADATA, CASE_TYPES, EMPTY_CASE_FILTERS, FEATURED_CASES, findCases } from '../data/caseExplorer';
 import {
   ChevronDown,
   ChevronUp,
@@ -16,13 +16,6 @@ import {
   ArrowRight,
   AlertCircle,
 } from 'lucide-react';
-
-const FEATURED_CASES = new Set([
-  'case-voucher-configuration',
-  'case-transaction-recovery',
-  'case-lark-migration',
-  'case-m365-access-sync',
-]);
 
 function CaseDisclosure({ id, expanded, render }: {
   id: string;
@@ -134,7 +127,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({
     const Icon = findings ? Search : CheckCircle2;
 
     return (
-      <div className="flex max-w-3xl items-start gap-2.5 rounded-lg border border-[#242138] bg-[#19162B] px-3.5 py-3">
+      <div className="flex max-w-3xl items-start gap-2.5 border-t border-[#242138] pt-3">
         <Icon className="mt-0.5 h-4 w-4 shrink-0 text-[#F6F2E9]" aria-hidden="true" />
         <div className="space-y-1">
           <p className="text-xs text-[#CFCAC0] font-semibold">
@@ -170,7 +163,6 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({
 
         {timeline ? (
           <CaseTimeline
-            id={`${cs.id}-timeline-note`}
             title={explorer.timeline}
             stages={timeline.map((stage) => explorer.stages[stage])}
             steps={cs.whatIDid}
@@ -259,7 +251,6 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({
         id={study.id}
         key={study.id}
         aria-labelledby={`${study.id}-heading`}
-        data-glow
         className={`case-panel min-w-0 scroll-mt-24 border border-[#242138] bg-[#12101F] ${compact
           ? 'rounded-xl px-4 py-4 sm:px-5'
           : 'rounded-2xl p-5 sm:p-6 shadow-sm'} ${isMigration && showAll ? 'lg:col-span-2' : ''}`}

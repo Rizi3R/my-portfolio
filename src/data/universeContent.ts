@@ -175,7 +175,7 @@ export const PROFILE: ProfileData = {
   location: 'Selangor / Kuala Lumpur, Malaysia',
   email: 'ariesirhan25@gmail.com',
   linkedIn: 'https://www.linkedin.com/in/aries-razak-a36045256',
-  intro: "I support business applications, workplace systems and multi-site IT operations. My work spans incident investigation, integrations, user access, infrastructure troubleshooting and process improvement.",
+  intro: "I support business applications and IT across multi-site retail and F&B: troubleshooting Xilnex POS and escalating to vendors when needed, configuring outlets for GrabFood, foodpanda and ShopeeFood, setting up IT for new stores, and leading the internal move from Google Workspace to Lark at HWC Coffee Malaysia.",
   resumeSummary:
     'System Application Specialist with experience across application support, business systems administration, user onboarding and access cleanup, third-party delivery-platform configuration, and multi-site IT setup. Led the internal Google Workspace to Lark migration at HWC Coffee Malaysia with support from the Lark team and created an Excel template for recurring Xilnex promotion imports at emart24 Malaysia.',
   availabilityNote:

@@ -109,7 +109,7 @@ Set `PLAYWRIGHT_CHROMIUM_EXECUTABLE` to use an installed Chromium binary. Set `P
 - **Install command:** `npm ci --include=dev`
 - **Build command:** `npm run build`
 - **Output directory:** `dist`
-- **Security headers & SPA rewrites:** Applied in `vercel.json` for production responses and non-API client routes.
+- **Security headers:** Applied in `vercel.json` for production responses. There is no catch-all rewrite: the app lives at `/` (with `?lang=`, `?view=` and `#case-…`), and unknown paths get the generated `404.html` with a real 404 status.
 
 After deployment, compare the public `/build-info.json` commit with GitHub `main`. The field is set from `VERCEL_GIT_COMMIT_SHA` when Vercel exposes it and is `null` when the SHA is unavailable. The same file reports the built case count. Open `/cases/index.html` to check the static index independently of the interactive view.
 

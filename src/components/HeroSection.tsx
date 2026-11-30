@@ -5,9 +5,10 @@ import {
   Briefcase,
   MapPin,
   Award,
+  ArrowUpRight,
 } from 'lucide-react';
 import { useI18n } from '../i18n';
-import { SupportSystemDiagram } from './SupportSystemDiagram';
+import { CASE_METADATA, FEATURED_CASES } from '../data/caseExplorer';
 
 interface HeroSectionProps {
   onOpenResume: (trigger?: HTMLElement | null) => void;
@@ -19,6 +20,9 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
   onOpenCaseStudy,
 }) => {
   const { t, content, format } = useI18n();
+  const featured = content.caseStudies
+    .filter((study) => FEATURED_CASES.has(study.id))
+    .sort((a, b) => Object.keys(CASE_METADATA).indexOf(a.id) - Object.keys(CASE_METADATA).indexOf(b.id));
 
   return (
     <section
@@ -39,11 +43,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                 id="hero-heading"
                 className="font-display text-[2.4rem] sm:text-5xl xl:text-6xl font-bold text-[#F6F2E9] tracking-tight leading-[1.08] max-w-[20ch]"
               >
-                {t.hero.positioningTitle.split(' ').map((word, i, words) => (
-                  <span key={`${word}-${i}`} className="hero-word" style={{ '--i': i } as React.CSSProperties}>
-                    {i < words.length - 1 ? `${word} ` : word}
-                  </span>
-                ))}
+                {t.hero.positioningTitle}
               </h1>
 
               <div className="h-px w-16 bg-[#F2A77D]" aria-hidden="true" />
@@ -106,39 +106,40 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
             </dl>
           </div>
 
-          {/* Right Column: Conceptual Support Workflow Illustration */}
-          <div className="lg:col-span-5">
-            <figure
-              aria-labelledby="hero-diagram-caption"
-              className="bg-[#12101F] border border-[#242138] rounded-2xl p-4 sm:p-5 space-y-3"
-            >
-              <figcaption
-                id="hero-diagram-caption"
-                className="pb-3 border-b border-[#242138] text-xs text-[#A8C5FF] font-semibold"
-              >
-                {t.hero.workflowCaption}
-              </figcaption>
-
-              <SupportSystemDiagram onOpenCaseStudy={onOpenCaseStudy} />
-
-              {/* Readable Conceptual Troubleshooting Sequence */}
-              <div className="pt-3.5 border-t border-[#242138] space-y-3">
-                <div className="text-xs text-[#CFCAC0]">
-                  {t.hero.triageFlowLabel}
-                </div>
-                <ol className="list-decimal pl-6 space-y-1 text-xs sm:text-[13px] font-sans text-[#F6F2E9]">
-                  {t.hero.triageSteps.map((step, index) => (
-                    <li key={index} className="pl-1 leading-relaxed marker:text-[#F2A77D]">
-                      {step}
-                    </li>
-                  ))}
-                </ol>
-                <p className="text-xs text-[#CFCAC0] leading-relaxed">
-                  {t.hero.diagramDisclaimer}
-                </p>
-              </div>
-            </figure>
-          </div>
+          {/* Right Column: the featured cases themselves, so real work is in the first screen */}
+          <nav aria-label={t.caseStudies.heading} className="lg:col-span-5">
+            <ul className="divide-y divide-[#242138] border-y border-[#242138]">
+              {featured.map((study) => (
+                <li key={study.id}>
+                  <a
+                    href={`#${study.id}`}
+                    onClick={(event) => {
+                      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+                      event.preventDefault();
+                      onOpenCaseStudy(study.id);
+                    }}
+                    className="group flex items-start gap-3 rounded-lg py-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#A8C5FF]"
+                  >
+                    <div className="min-w-0 flex-1 space-y-1.5">
+                      <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-[#CFCAC0]">
+                        <span className="font-medium">{study.organization}</span>
+                        <span aria-hidden="true">·</span>
+                        <span className="rounded border border-[#242138] bg-[#19162B] px-2 py-0.5 text-[#A8C5FF]">
+                          {t.caseExplorer.evidence[CASE_METADATA[study.id].evidence]}
+                        </span>
+                      </div>
+                      <p className="font-display text-lg font-bold leading-snug text-[#F6F2E9] underline-offset-4 group-hover:underline [overflow-wrap:anywhere]">
+                        {study.title}
+                      </p>
+                      {/* The full case card follows right below on phones; keep the list short there. */}
+                      <p className="hidden text-sm leading-relaxed text-[#CFCAC0] sm:block">{study.summaryLine}</p>
+                    </div>
+                    <ArrowUpRight className="mt-6 h-4 w-4 shrink-0 text-[#A8C5FF]" aria-hidden="true" />
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
         </div>
       </div>
     </section>

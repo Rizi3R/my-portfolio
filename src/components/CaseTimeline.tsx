@@ -1,40 +1,24 @@
-import { useState } from 'react';
-import { Check } from 'lucide-react';
-
-export function CaseTimeline({ id, title, stages, steps }: {
-  id: string;
+export function CaseTimeline({ title, stages, steps }: {
   title: string;
   stages: readonly string[];
   steps: readonly string[];
 }) {
-  const [active, setActive] = useState(0);
-
   return (
-    <div className="space-y-2.5">
+    <div className="space-y-3">
       <h4 className="text-xs text-[#CFCAC0] font-semibold">{title}</h4>
-      <ol className="grid gap-2 sm:grid-cols-3">
+      <ol className="space-y-3">
         {stages.map((stage, index) => (
-          <li key={stage} className="min-w-0">
-            <button
-              type="button"
-              aria-pressed={active === index}
-              aria-controls={id}
-              onClick={() => setActive(index)}
-              className="flex w-full min-h-11 items-center gap-2 rounded-lg border border-[#3A3654] px-3 py-2 text-start text-sm font-medium transition-colors hover:border-[#A8C5FF] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#A8C5FF] aria-pressed:border-[#A8C5FF] aria-pressed:bg-[#1A2133]"
-            >
-              <span className="flex size-5 shrink-0 items-center justify-center rounded-full border border-[#737FA6] text-xs text-[#A8C5FF]" aria-hidden="true">
-                {active === index && <Check size={12} />}
+          <li key={stage} className="grid gap-x-4 gap-y-1 sm:grid-cols-[9rem_1fr]">
+            <span className="flex items-start gap-2 text-sm font-semibold text-[#A8C5FF]">
+              <span className="flex size-5 shrink-0 items-center justify-center rounded-full border border-[#737FA6] text-xs tabular-nums" aria-hidden="true">
+                {index + 1}
               </span>
-              <span>{stage}</span>
-            </button>
+              {stage}
+            </span>
+            <p className="leading-relaxed">{steps[index]}</p>
           </li>
         ))}
       </ol>
-      <div role="status" id={id}>
-        <p key={active} className="case-timeline-note rounded-lg border-l-2 border-[#737FA6] bg-[#19162B] px-4 py-3 leading-relaxed">
-          {steps[active]}
-        </p>
-      </div>
     </div>
   );
 }

@@ -65,19 +65,6 @@ export interface UiTranslations {
     locationTerm: string;
     certificationTerm: string;
     certificationName: string;
-    workflowCaption: string;
-    coreFocus: string;
-    coreFocusTitle: string;
-    nodes: {
-      users: { label: string; detail: string };
-      access: { label: string; detail: string };
-      integrations: { label: string; detail: string };
-      vendors: { label: string; detail: string };
-    };
-    replayAnimation: string;
-    triageFlowLabel: string;
-    triageSteps: [string, string, string, string];
-    diagramDisclaimer: string;
   };
   caseExplorer: {
     search: string;
@@ -142,7 +129,6 @@ export interface UiTranslations {
     intro: string;
     atlasPrompt: string;
     openAtlasCta: string;
-    caseCount: string;
     provenIn: string;
   };
   credentials: {

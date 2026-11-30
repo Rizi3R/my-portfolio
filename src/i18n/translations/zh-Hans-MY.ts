@@ -52,25 +52,6 @@ export const zhHansMYUi: UiTranslations = {
     locationTerm: '所在地区',
     certificationTerm: '专业认证',
     certificationName: 'AWS Certified Cloud Practitioner',
-    workflowCaption: '支持系统示意图',
-    coreFocus: '核心方向',
-    coreFocusTitle: '业务应用与 SaaS 系统',
-    nodes: {
-      users: { label: '业务用户', detail: '日常支持与使用引导' },
-      access: { label: '账号权限', detail: '入职开通与离职清理' },
-      integrations: { label: '平台集成', detail: '参数配置与数据同步' },
-      vendors: { label: '外部厂商', detail: '故障协调跟进' },
-    },
-    replayAnimation: '重播动画',
-    triageFlowLabel: '常见问题排查示意流程',
-    triageSteps: [
-      '确认异常现象',
-      '核查相关设置',
-      '处理或转交厂商跟进',
-      '复测并确认状态',
-    ],
-    diagramDisclaimer:
-      '此为简化概念示意图。实际处理路径取决于具体问题情况以及是否需要厂商进一步排查。',
   },
   caseExplorer: {
     search: "搜索案例",
@@ -169,7 +150,6 @@ export const zhHansMYUi: UiTranslations = {
       '在应用支持、SaaS 管理、集成配置与门店运维工作中实际运用的四大核心领域。',
     atlasPrompt: '想查看各项工具如何在不同岗位与项目中相互关联？',
     openAtlasCta: '在互动实验室中打开技能图谱',
-    caseCount: '个案例研究',
     provenIn: '实战案例',
   },
   credentials: {
@@ -226,7 +206,7 @@ export const zhHansMYUi: UiTranslations = {
     email: '邮件',
     linkedIn: 'LinkedIn',
     resume: '简历',
-    printableSummary: '可打印摘要',
+    printableSummary: '纯文本简历',
     top: '返回顶部',
   },
   resume: {
@@ -236,7 +216,7 @@ export const zhHansMYUi: UiTranslations = {
     languageTagPrefix: '当前语言：{language}',
     printSavePdf: '打印 / 保存为 PDF',
     closeAriaLabel: '关闭简历预览窗口',
-    printableSummaryHeader: '可打印简历摘要 · {name}',
+    printableSummaryHeader: '纯文本简历 · {name}',
     linkedInProfile: 'LinkedIn 主页',
     summaryHeading: '个人简介',
     experienceHeading: '工作经历',
@@ -296,7 +276,7 @@ export const zhHansMYUi: UiTranslations = {
       },
       atlas: { label: '全部技能图谱', sublabel: '查看四大领域共 {count} 项记录能力' },
       plain: {
-        label: '纯白可打印摘要视图',
+        label: '纯文本简历',
         sublabel: '适合直接打印或保存的简洁单页版本',
       },
       receipt: {
@@ -739,7 +719,7 @@ export const zhHansMYContent: PortfolioContentTranslations = {
     title: '应用支持与业务系统',
     currentRole: 'System Application Specialist',
     location: '雪兰莪 / 吉隆坡，马来西亚',
-    intro: "我负责业务应用、办公系统及多地点 IT 运营支持，工作涉及事件排查、系统集成、用户访问、基础设施故障排查和流程改进。",
+    intro: "我为多门店零售与餐饮业务提供业务应用和 IT 支持：排查 Xilnex POS 问题并在需要时向厂商升级处理，为 GrabFood、foodpanda 和 ShopeeFood 配置门店设置，为新门店部署 IT，并在 HWC Coffee Malaysia 主导从 Google Workspace 到 Lark 的内部迁移。",
     resumeSummary:
       '现任 System Application Specialist，拥有应用支持、业务系统管理、员工入离职权限治理、第三方外送平台配置以及新门店 IT 部署经验。曾在 HWC Coffee Malaysia 在 Lark 团队支持下主导公司内部从 Google Workspace 迁移至 Lark，并在 emart24 Malaysia 制作了用于 Xilnex 周期性促销批量导入的 Excel 模板。',
     availabilityNote:

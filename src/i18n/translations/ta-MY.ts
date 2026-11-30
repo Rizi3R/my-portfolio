@@ -52,25 +52,6 @@ export const taMYUi: UiTranslations = {
     locationTerm: 'இடம்',
     certificationTerm: 'சான்றிதழ்',
     certificationName: 'AWS Certified Cloud Practitioner',
-    workflowCaption: 'மாதிரி ஆதரவு அமைப்பு வரைபடம்',
-    coreFocus: 'முதன்மை கவனம்',
-    coreFocusTitle: 'வணிகப் பயன்பாடுகள் & SaaS',
-    nodes: {
-      users: { label: 'பயனர்கள்', detail: 'ஆதரவு மற்றும் பயன்பாட்டு வழிகாட்டல்' },
-      access: { label: 'அணுகல்', detail: 'கணக்கு வழங்கல் & அணுகல் நீக்கம்' },
-      integrations: { label: 'ஒருங்கிணைப்புகள்', detail: 'உள்ளமைவு மற்றும் ஒத்திசைவு' },
-      vendors: { label: 'வழங்குநர்கள்', detail: 'சிக்கல் ஒருங்கிணைப்பு' },
-    },
-    replayAnimation: 'அசைவூட்டத்தை மீண்டும் இயக்கு',
-    triageFlowLabel: 'மாதிரி சிக்கல் வகைப்படுத்தல் ஓட்டம்',
-    triageSteps: [
-      'அறிகுறிகளை உறுதிப்படுத்து',
-      'தொடர்புடைய அமைப்புகளைச் சரிபார்',
-      'தீர்வு காண் அல்லது மேல்நிலைப்படுத்து',
-      'நிலையை உறுதி செய்',
-    ],
-    diagramDisclaimer:
-      'எளிமைப்படுத்தப்பட்ட கருத்து விளக்கம். உண்மையான செயல்முறை சிக்கலின் தன்மை மற்றும் வழங்குநர் தரப்பு ஆய்வின் தேவையைப் பொறுத்தது.',
   },
   caseExplorer: {
     search: "வழக்குகளைத் தேடு",
@@ -170,7 +151,6 @@ export const taMYUi: UiTranslations = {
       'பயன்பாட்டு ஆதரவு, SaaS நிர்வாகம், ஒருங்கிணைப்பு உள்ளமைவு மற்றும் கிளை செயல்பாடுகளில் பயன்படுத்தப்படும் முக்கிய நடைமுறைத் திறன்கள்.',
     atlasPrompt: 'பணிகள் முழுவதும் இந்தக் கருவிகள் எவ்வாறு இணைகின்றன என்பதைக் காண வேண்டுமா?',
     openAtlasCta: 'Interactive Lab-இல் Skill Atlas-ஐத் திறக்கவும்',
-    caseCount: 'வழக்கு ஆய்வுகள்',
     provenIn: 'நிரூபணம்',
   },
   credentials: {
@@ -227,7 +207,7 @@ export const taMYUi: UiTranslations = {
     email: 'மின்னஞ்சல்',
     linkedIn: 'LinkedIn',
     resume: 'விண்ணப்பக் குறிப்பு',
-    printableSummary: 'அச்சிடக்கூடிய சுருக்கம்',
+    printableSummary: 'எளிய உரை விண்ணப்பக் குறிப்பு',
     top: 'மேலே',
   },
   resume: {
@@ -237,7 +217,7 @@ export const taMYUi: UiTranslations = {
     languageTagPrefix: 'மொழி: {language}',
     printSavePdf: 'அச்சிடு / PDF சேமி',
     closeAriaLabel: 'விண்ணப்பக் குறிப்பு பார்வையை மூடவும்',
-    printableSummaryHeader: 'அச்சிடக்கூடிய சுருக்கம் · {name}',
+    printableSummaryHeader: 'எளிய உரை விண்ணப்பக் குறிப்பு · {name}',
     linkedInProfile: 'LinkedIn சுயவிவரம்',
     summaryHeading: 'சுருக்கம்',
     experienceHeading: 'அனுபவம்',
@@ -297,7 +277,7 @@ export const taMYUi: UiTranslations = {
       },
       atlas: { label: 'முழு Skill Atlas', sublabel: '4 பிரிவுகளில் {count} திறன் பதிவுகள்' },
       plain: {
-        label: 'அச்சிடக்கூடிய சுருக்கம்',
+        label: 'எளிய உரை விண்ணப்பக் குறிப்பு',
         sublabel: 'உயர்-மாறுபாடு அச்சிடக்கூடிய விண்ணப்பக் குறிப்புப் பார்வை',
       },
       receipt: {
@@ -760,7 +740,7 @@ export const taMYContent: PortfolioContentTranslations = {
     title: 'பயன்பாட்டு ஆதரவு & வணிக அமைப்புகள்',
     currentRole: 'System Application Specialist',
     location: 'சிலாங்கூர் / கோலாலம்பூர், மலேசியா',
-    intro: "வணிகப் பயன்பாடுகள், பணியிட அமைப்புகள் மற்றும் பல இடங்களிலான IT செயல்பாடுகளுக்கு ஆதரவளிக்கிறேன். சம்பவ ஆய்வு, ஒருங்கிணைப்பு, பயனர் அணுகல், உள்கட்டமைப்புச் சிக்கல் ஆய்வு மற்றும் செயல்முறை மேம்பாடு ஆகியவை எனது பணியில் அடங்கும்.",
+    intro: "பல கிளைகள் கொண்ட சில்லறை மற்றும் உணவு, பான (F&B) வணிகங்களில் வணிகப் பயன்பாடுகளுக்கும் IT-க்கும் ஆதரவளிக்கிறேன்: Xilnex POS சிக்கல்களைச் சரிசெய்து தேவைப்படும்போது வழங்குநரிடம் மேலனுப்புதல், GrabFood, foodpanda, ShopeeFood ஆகியவற்றுக்கான கிளை அமைப்புகளை உள்ளமைத்தல், புதிய கடைகளுக்கு IT அமைத்தல், HWC Coffee Malaysia-வில் Google Workspace-இலிருந்து Lark-க்கு உள் இடமாற்றத்தை வழிநடத்துதல்.",
     resumeSummary:
       'பயன்பாட்டு ஆதரவு, வணிக அமைப்புகள் நிர்வாகம், பயனர் கணக்கு சேர்க்கை மற்றும் அணுகல் நீக்கம், மூன்றாம் தரப்பு விநியோகத் தள உள்ளமைவு மற்றும் பல கிளை IT அமைப்பில் அனுபவமுள்ள System Application Specialist. HWC Coffee Malaysia-வில் Lark குழுவின் ஆதரவுடன் Google Workspace-இலிருந்து Lark-க்கு உள் இடம்பெயர்வை வழிநடத்தினேன் மற்றும் emart24 Malaysia-வில் தொடர் Xilnex சலுகை இறக்குமதிகளுக்காக Excel வார்ப்புருவை உருவாக்கினேன்.',
     availabilityNote:

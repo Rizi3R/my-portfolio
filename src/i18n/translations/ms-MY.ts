@@ -52,25 +52,6 @@ export const msMYUi: UiTranslations = {
     locationTerm: 'Lokasi',
     certificationTerm: 'Pensijilan',
     certificationName: 'AWS Certified Cloud Practitioner',
-    workflowCaption: 'Rajah ilustrasi sokongan',
-    coreFocus: 'Tumpuan Utama',
-    coreFocusTitle: 'Aplikasi Perniagaan & SaaS',
-    nodes: {
-      users: { label: 'Pengguna', detail: 'Sokongan dan penggunaan' },
-      access: { label: 'Akses', detail: 'Penyediaan dan penamatan akses' },
-      integrations: { label: 'Integrasi', detail: 'Konfigurasi dan penyegerakan' },
-      vendors: { label: 'Vendor', detail: 'Penyelarasan insiden' },
-    },
-    replayAnimation: 'Main semula animasi',
-    triageFlowLabel: 'Contoh aliran saringan isu',
-    triageSteps: [
-      'Sahkan simptom',
-      'Semak tetapan berkaitan',
-      'Selesaikan atau eskalasi',
-      'Sahkan status',
-    ],
-    diagramDisclaimer:
-      'Ilustrasi konsep ringkas. Laluan sebenar bergantung pada jenis isu dan sama ada siasatan pihak vendor diperlukan.',
   },
   caseExplorer: {
     search: "Cari kajian kes",
@@ -170,7 +151,6 @@ export const msMYUi: UiTranslations = {
       'Bidang praktikal utama yang diamalkan dalam sokongan aplikasi, pentadbiran SaaS, konfigurasi integrasi, dan operasi cawangan.',
     atlasPrompt: 'Ingin lihat bagaimana alatan ini berhubung merentasi peranan?',
     openAtlasCta: 'Buka Atlas Kemahiran di Makmal Interaktif',
-    caseCount: 'kajian kes',
     provenIn: 'Dibuktikan dalam',
   },
   credentials: {
@@ -227,7 +207,7 @@ export const msMYUi: UiTranslations = {
     email: 'E-mel',
     linkedIn: 'LinkedIn',
     resume: 'Resume',
-    printableSummary: 'Ringkasan Boleh Cetak',
+    printableSummary: 'Resume Teks Biasa',
     top: 'Atas',
   },
   resume: {
@@ -237,7 +217,7 @@ export const msMYUi: UiTranslations = {
     languageTagPrefix: 'Bahasa: {language}',
     printSavePdf: 'Cetak / Simpan PDF',
     closeAriaLabel: 'Tutup pemapar resume',
-    printableSummaryHeader: 'Ringkasan Boleh Cetak · {name}',
+    printableSummaryHeader: 'Resume Teks Biasa · {name}',
     linkedInProfile: 'Profil LinkedIn',
     summaryHeading: 'Ringkasan',
     experienceHeading: 'Pengalaman',
@@ -297,7 +277,7 @@ export const msMYUi: UiTranslations = {
       },
       atlas: { label: 'Atlas Kemahiran Penuh', sublabel: '{count} keupayaan merentasi 4 bidang' },
       plain: {
-        label: 'Ringkasan Boleh Cetak',
+        label: 'Resume Teks Biasa',
         sublabel: 'Paparan resume boleh cetak kontras tinggi',
       },
       receipt: {
@@ -760,7 +740,7 @@ export const msMYContent: PortfolioContentTranslations = {
     title: 'Sokongan Aplikasi & Sistem Perniagaan',
     currentRole: 'System Application Specialist',
     location: 'Selangor / Kuala Lumpur, Malaysia',
-    intro: "Saya menyokong aplikasi perniagaan, sistem tempat kerja dan operasi IT berbilang lokasi. Kerja saya meliputi siasatan insiden, integrasi, akses pengguna, penyelesaian masalah infrastruktur dan penambahbaikan proses.",
+    intro: "Saya menyokong aplikasi perniagaan dan IT di rangkaian runcit dan F&B berbilang lokasi: menyelesaikan masalah Xilnex POS dan membuat eskalasi kepada vendor apabila perlu, mengkonfigurasi outlet untuk GrabFood, foodpanda dan ShopeeFood, menyediakan IT untuk kedai baharu, serta mengetuai peralihan dalaman daripada Google Workspace ke Lark di HWC Coffee Malaysia.",
     resumeSummary:
       'System Application Specialist berpengalaman dalam sokongan aplikasi, pentadbiran sistem perniagaan, penyediaan akaun dan penamatan akses pengguna, konfigurasi integrasi platform penghantaran pihak ketiga, dan penyediaan IT cawangan baharu. Mengetuai migrasi Google Workspace ke Lark secara dalaman di HWC Coffee Malaysia dengan sokongan daripada pasukan Lark serta menghasilkan templat Excel untuk pengimportan promosi berkala Xilnex di emart24 Malaysia.',
     availabilityNote:

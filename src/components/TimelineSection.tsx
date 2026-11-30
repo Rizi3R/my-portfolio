@@ -8,7 +8,6 @@ export const TimelineSection: React.FC = () => {
   const headingRef = useSectionEntrance();
   const [expandedIds, setExpandedIds] = useState<Record<string, boolean>>({
     'exp-emart24': true,
-    'exp-hwc': true,
   });
 
   const toggleExpand = (id: string) => {
@@ -103,7 +102,7 @@ export const TimelineSection: React.FC = () => {
                   >
                     <div className="hidden lg:block lg:col-span-4" />
                     <div className="lg:col-span-8 space-y-4">
-                      <ul className="space-y-2 text-sm text-[#E6E1D6] list-disc pl-5 leading-relaxed">
+                      <ul className="max-w-[58ch] space-y-2 text-sm text-[#E6E1D6] list-disc pl-5 leading-relaxed">
                         {exp.highlights.map((bullet, bulletIdx) => (
                           <li key={bulletIdx}>{bullet}</li>
                         ))}

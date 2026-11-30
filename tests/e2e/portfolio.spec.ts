@@ -52,8 +52,20 @@ test('deep links open non-featured cases and collapse removes their detail from 
   await expect(study.locator('[id$="-body"]')).toHaveAttribute('inert', '');
   await page.goto('/?lang=en-MY#case-voucher-configuration');
   const timeline = page.locator('#case-voucher-configuration-body');
-  await timeline.getByRole('button', { name: 'Verify' }).press('Enter');
-  await expect(timeline.getByRole('button', { name: 'Verify' })).toHaveAttribute('aria-pressed', 'true');
+  await expect(timeline.getByRole('listitem').filter({ hasText: 'Verify' })).toBeVisible();
+});
+
+test('the header fits at tablet and small-laptop widths in every language', async ({ page }) => {
+  for (const width of [768, 1024]) {
+    await page.setViewportSize({ width, height: 900 });
+    for (const locale of ['en-MY', 'ms-MY', 'zh-Hans-MY', 'ta-MY']) {
+      await page.goto(`/?lang=${locale}`);
+      await expect(page.locator('html')).toHaveAttribute('lang', locale);
+      const fits = await page.evaluate(() => [...document.querySelectorAll('header button, header a')]
+        .every((el) => el.getBoundingClientRect().right <= document.documentElement.clientWidth));
+      expect(fits, `${locale} at ${width}px`).toBe(true);
+    }
+  }
 });
 
 test('keyboard opens the résumé, traps focus and restores it on Escape', async ({ page }) => {

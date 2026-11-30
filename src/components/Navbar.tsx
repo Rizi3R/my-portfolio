@@ -106,7 +106,7 @@ export const Navbar: React.FC<NavbarProps> = ({
 
         <nav
           aria-label={t.accessibility.primaryNavLabel}
-          className="hidden md:flex items-center gap-6 lg:gap-8 text-sm font-medium text-[#E6E1D6]"
+          className="hidden lg:flex items-center gap-8 text-sm font-medium text-[#E6E1D6]"
         >
           {navLinks.map((link) => (
             <a
@@ -121,7 +121,7 @@ export const Navbar: React.FC<NavbarProps> = ({
         </nav>
 
         <div className="flex items-center gap-2 shrink-0">
-          <div className="hidden md:inline-flex">
+          <div className="hidden lg:inline-flex">
             <LanguageSelector variant="header" />
           </div>
 
@@ -141,7 +141,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             ref={menuButtonRef}
             type="button"
             onClick={() => setMobileMenuOpen((prev) => !prev)}
-            className="md:hidden p-2 rounded-lg text-[#F6F2E9] hover:text-[#A8C5FF] border border-[#242138] cursor-pointer min-w-[44px] min-h-[44px] flex items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#A8C5FF]"
+            className="lg:hidden p-2 rounded-lg text-[#F6F2E9] hover:text-[#A8C5FF] border border-[#242138] cursor-pointer min-w-[44px] min-h-[44px] flex items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#A8C5FF]"
             aria-label={mobileMenuOpen ? t.accessibility.closeMenu : t.accessibility.openMenu}
             aria-expanded={mobileMenuOpen}
             aria-controls="mobile-primary-nav"
@@ -155,7 +155,7 @@ export const Navbar: React.FC<NavbarProps> = ({
         <nav
           id="mobile-primary-nav"
           aria-label={t.accessibility.mobileNavLabel}
-          className="md:hidden bg-[#0A0913] border-b border-[#242138] px-4 py-3 space-y-1 max-h-[82dvh] overflow-y-auto"
+          className="lg:hidden bg-[#0A0913] border-b border-[#242138] px-4 py-3 space-y-1 max-h-[82dvh] overflow-y-auto"
         >
           <LanguageSelector
             variant="mobile"

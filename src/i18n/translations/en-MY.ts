@@ -160,25 +160,6 @@ export const enMYUi: UiTranslations = {
     locationTerm: 'Location',
     certificationTerm: 'Certification',
     certificationName: 'AWS Certified Cloud Practitioner',
-    workflowCaption: 'Illustrative support diagram',
-    coreFocus: 'Core Focus',
-    coreFocusTitle: 'Business Applications & SaaS',
-    nodes: {
-      users: { label: 'Users', detail: 'Support and adoption' },
-      access: { label: 'Access', detail: 'Onboarding and offboarding' },
-      integrations: { label: 'Integrations', detail: 'Configuration and sync' },
-      vendors: { label: 'Vendors', detail: 'Incident coordination' },
-    },
-    replayAnimation: 'Replay animation',
-    triageFlowLabel: 'Example triage flow',
-    triageSteps: [
-      'Confirm symptoms',
-      'Check relevant settings',
-      'Resolve or escalate',
-      'Verify status',
-    ],
-    diagramDisclaimer:
-      'Simplified conceptual illustration. Actual paths depend on the issue and whether vendor-side investigation is required.',
   },
   caseExplorer: {
     search: "Search cases",
@@ -277,7 +258,6 @@ export const enMYUi: UiTranslations = {
       'Core practical areas applied across application support, SaaS administration, integration configuration, and site operations.',
     atlasPrompt: 'Want to inspect how these tools connect across roles?',
     openAtlasCta: 'Open Skill Atlas in Interactive Lab',
-    caseCount: 'case studies',
     provenIn: 'Proven in',
   },
   credentials: {
@@ -334,7 +314,7 @@ export const enMYUi: UiTranslations = {
     email: 'Email',
     linkedIn: 'LinkedIn',
     resume: 'Résumé',
-    printableSummary: 'Printable Summary',
+    printableSummary: 'Plain-text Résumé',
     top: 'Top',
   },
   resume: {
@@ -344,7 +324,7 @@ export const enMYUi: UiTranslations = {
     languageTagPrefix: 'Language: {language}',
     printSavePdf: 'Print / Save PDF',
     closeAriaLabel: 'Close résumé viewer',
-    printableSummaryHeader: 'Printable Summary · {name}',
+    printableSummaryHeader: 'Plain-text Résumé · {name}',
     linkedInProfile: 'LinkedIn Profile',
     summaryHeading: 'Summary',
     experienceHeading: 'Experience',
@@ -404,7 +384,7 @@ export const enMYUi: UiTranslations = {
       },
       atlas: { label: 'Full Skill Atlas', sublabel: '{count} capabilities across 4 tracks' },
       plain: {
-        label: 'Printable Summary',
+        label: 'Plain-text Résumé',
         sublabel: 'Unified high-contrast printable résumé view',
       },
       receipt: {

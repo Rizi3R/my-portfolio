@@ -39,6 +39,14 @@ export const CASE_METADATA: Record<string, CaseMetadata> = {
   'case-architecture-evaluation': { domain: 'evaluation', type: 'assessment', evidence: 'assessment', skills: ['node-delivery-integrations'], roles: ['integrationSupport', 'businessSystems'], compact: true },
 };
 
+// Shown on the homepage and in the hero; the rest live in the explorer.
+export const FEATURED_CASES: ReadonlySet<string> = new Set([
+  'case-voucher-configuration',
+  'case-transaction-recovery',
+  'case-lark-migration',
+  'case-integrations',
+]);
+
 export interface CaseFilters {
   query: string;
   domain: string;

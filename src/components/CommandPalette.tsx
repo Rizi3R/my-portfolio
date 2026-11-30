@@ -243,7 +243,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
         category: 'Perspectives & Tools',
         label: t.commandPalette.actions.plain.label,
         sublabel: t.commandPalette.actions.plain.sublabel,
-        keywords: 'printable summary plain view',
+        keywords: 'printable summary plain text resume view',
         icon: <FileText className="w-4 h-4 text-[#CFCAC0]" />,
         perform: () => {
           onSelectView('plain');

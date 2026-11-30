@@ -9,8 +9,7 @@
  * - Strict isolation of UiPath & RPA as 'learning'.
  */
 
-import { readFileSync } from 'node:fs';
-import { CASE_DOMAINS, CASE_EVIDENCE, CASE_METADATA, CASE_ROLES, CASE_STAGES, CASE_TYPES } from '../src/data/caseExplorer';
+import { CASE_DOMAINS, CASE_EVIDENCE, CASE_METADATA, CASE_ROLES, CASE_STAGES, CASE_TYPES, FEATURED_CASES } from '../src/data/caseExplorer';
 import {
   NODES,
   EDGES,
@@ -237,9 +236,8 @@ for (const study of CASE_STUDIES) {
 for (const id of Object.keys(CASE_METADATA)) {
   if (!caseIds.has(id)) logError(`Explorer metadata references a missing case: ${id}`);
 }
-const diagram = readFileSync(new URL('../src/components/SupportSystemDiagram.tsx', import.meta.url), 'utf8');
-for (const [, id] of diagram.matchAll(/caseId: '(case-[a-z0-9-]+)'/g)) {
-  if (!caseIds.has(id)) logError(`Support diagram references a missing case: ${id}`);
+for (const id of FEATURED_CASES) {
+  if (!caseIds.has(id)) logError(`Featured case is missing: ${id}`);
 }
 
 const masteryWords = ['expert', 'advanced', 'proficient', 'mastery', 'extensive'];
